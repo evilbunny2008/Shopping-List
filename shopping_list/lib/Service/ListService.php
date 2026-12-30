@@ -335,6 +335,12 @@ class ListService {
 			->where($qb->expr()->eq('list_id', $qb->createNamedParameter($listId)))
 			->executeStatement();
 
+		// Forget what was put right in scans of the list
+		$qb = $this->db->getQueryBuilder();
+		$qb->delete('shopping_list_scanfix')
+			->where($qb->expr()->eq('list_id', $qb->createNamedParameter($listId)))
+			->executeStatement();
+
 		// Delete shares
 		$qb = $this->db->getQueryBuilder();
 		$qb->delete('shopping_list_shares')

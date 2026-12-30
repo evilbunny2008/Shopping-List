@@ -163,6 +163,11 @@ changed settings and updated apps. To apply a change straight away, run
   background job deletes it after a day.
 - **Text:** the Android app deletes the scan from Nextcloud once it has the
   items. Any that are left behind are deleted after a day.
+- **Corrections:** what a user fixes in a scan stays on their phone, unless they
+  turn on sharing for that list in the Android app. Then the misread name and
+  its correction are kept with the list on the server, for everyone who can edit
+  it. Any of them can clear the list's corrections, and they go with the list
+  when it's deleted.
 
 ## If something goes wrong
 

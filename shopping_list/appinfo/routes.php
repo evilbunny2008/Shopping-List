@@ -56,6 +56,9 @@ return [
 		['name' => 'scan#create', 'url' => '/api/v1/scans', 'verb' => 'POST'],
 		['name' => 'scan#show', 'url' => '/api/v1/scans/{id}', 'verb' => 'GET'],
 		['name' => 'scan#destroy', 'url' => '/api/v1/scans/{id}', 'verb' => 'DELETE'],
+		['name' => 'scan_correction#index', 'url' => '/api/v1/lists/{listId}/scan-corrections', 'verb' => 'GET'],
+		['name' => 'scan_correction#save', 'url' => '/api/v1/lists/{listId}/scan-corrections', 'verb' => 'POST'],
+		['name' => 'scan_correction#clear', 'url' => '/api/v1/lists/{listId}/scan-corrections', 'verb' => 'DELETE'],
 
 		// Shares
 		['name' => 'share#index', 'url' => '/api/v1/lists/{listId}/shares', 'verb' => 'GET'],

@@ -13,6 +13,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   Nextcloud 32 or later) and deleted as soon as it has been. Without one the
   option is not offered. Items that are crossed out may still be read, so check
   the result before adding it
+- Share what you correct in a scanned list with the others who can edit it. It
+  is off until each person turns it on for a list in the Android app
 
 ## [1.16.0] - 2026-12-29
 
